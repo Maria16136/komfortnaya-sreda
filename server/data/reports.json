@@ -1,0 +1,793 @@
+[
+  {
+    "id": "242f60be-f3f5-42fc-ab64-6337acea8320",
+    "secretCode": "0406dd87",
+    "category": "Освещение",
+    "location": "Центральный район, улица Лесная, дом 15",
+    "description": "Не работает уличный фонарь возле подъезда, в вечернее время двор остаётся без освещения",
+    "status": "Решено",
+    "createdAt": "2026-11-27T19:59:34.716Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    },
+    "incidentId": "9114bae7-f2c0-4107-b451-473381190ab2"
+  },
+  {
+    "id": "ac7f847c-e03e-4d9a-a7f4-1e4742637d87",
+    "secretCode": "17fccf61",
+    "category": "Освещение",
+    "location": "Центральный район, улица Лесная, дом 15",
+    "description": "Не работает уличный фонарь возле подъезда, вечером двор остаётся без освещения",
+    "status": "Решено",
+    "createdAt": "2026-11-27T20:05:57.033Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "9114bae7-f2c0-4107-b451-473381190ab2",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    }
+  },
+  {
+    "id": "c62c952f-8294-4f17-9f90-e559f7c013d5",
+    "secretCode": "a80b8bb4",
+    "category": "Освещение",
+    "location": "Центральный район",
+    "description": "Не работает уличный фонарь возле дома, в вечернее время на улице очень темно.",
+    "status": "Новое",
+    "createdAt": "2026-11-28T16:02:47.510Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "2b86fdb4-9779-4b1d-98ae-ed58df2aef7f",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    }
+  },
+  {
+    "id": "a3e98f84-c8e1-4eba-82f1-0d2302cebdca",
+    "secretCode": "daa1a5a7",
+    "category": "Освещение",
+    "location": "Центральный район, улица Лесная, дом 15",
+    "description": "Не работает фонарь возле подъезда, двор вечером остаётся без света",
+    "status": "Решено",
+    "createdAt": "2026-11-28T16:06:06.134Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "9114bae7-f2c0-4107-b451-473381190ab2",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    }
+  },
+  {
+    "id": "cf359a28-89d6-4071-bb3e-e0867853e655",
+    "secretCode": "524faaad",
+    "category": "Освещение",
+    "location": "Центральный район, улица Луговая, дом 15",
+    "description": "Не горит фонарь во дворе, ночью ходить темно",
+    "status": "Новое",
+    "createdAt": "2026-11-28T16:12:59.333Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "6470f2d2-bfaa-4208-af0a-179f243a89b5",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    }
+  },
+  {
+    "id": "912a3949-9143-45fa-a092-4f771b64c9ef",
+    "secretCode": "598a5ae1",
+    "category": "Освещение",
+    "location": "Центральный район, улица Садовая, дом 10",
+    "description": "Не горит уличный фонарь во дворе, вечером очень темно.",
+    "status": "Новое",
+    "createdAt": "2026-11-28T16:18:23.183Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "d85d4e97-b3fb-4230-8c63-21a6fe557bde",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    },
+    "possibleSimilarReport": {
+      "id": "242f60be-f3f5-42fc-ab64-6337acea8320",
+      "description": "Не работает уличный фонарь возле подъезда, в вечернее время двор остаётся без освещения",
+      "location": "Центральный район, улица Лесная, дом 15"
+    }
+  },
+  {
+    "id": "5e3e12cb-7f26-46a3-8257-9b17e1c65592",
+    "secretCode": "9f289b3a",
+    "category": "Освещение",
+    "location": "Центральный район",
+    "description": "Не работает уличный фонарь возле подъезда, вечером двор остаётся без света.",
+    "status": "Новое",
+    "createdAt": "2026-11-28T16:22:45.147Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "2b86fdb4-9779-4b1d-98ae-ed58df2aef7f",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    }
+  },
+  {
+    "id": "ff973056-bcb2-4f70-9187-b61aedd2655a",
+    "secretCode": "cb2c000b",
+    "category": "Освещение",
+    "location": "Центральный район",
+    "description": "Не горит фонарь возле подъезда, вечером двор остаётся без света.",
+    "status": "В работе",
+    "createdAt": "2026-11-28T16:31:40.412Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "557ea535-1d90-4b77-a5d5-a00f26b524fb",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    },
+    "possibleSimilarReport": {
+      "id": "242f60be-f3f5-42fc-ab64-6337acea8320",
+      "description": "Не работает уличный фонарь возле подъезда, в вечернее время двор остаётся без освещения",
+      "location": "Центральный район, улица Лесная, дом 15"
+    }
+  },
+  {
+    "id": "41f32bb2-ab86-469e-bc5a-0860b7a6e646",
+    "secretCode": "ecf1a361",
+    "category": "Освещение",
+    "location": "Центральный район, улица Полевая, дом 8",
+    "description": "Не работает фонарь возле подъезда, вечером двор остаётся без света.",
+    "status": "Новое",
+    "createdAt": "2026-11-28T16:57:46.401Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "a685f22b-5a41-4a36-bc65-4b31bef39313",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    },
+    "possibleSimilarReport": {
+      "id": "c62c952f-8294-4f17-9f90-e559f7c013d5",
+      "description": "Не работает уличный фонарь возле дома, в вечернее время на улице очень темно.",
+      "location": "Центральный район"
+    }
+  },
+  {
+    "id": "8133dca5-b9d6-4cbb-8421-2e27a7a279f5",
+    "secretCode": "0ba7adc1",
+    "category": "Освещение",
+    "location": "Неизвестный район, улица Тестовая, дом 1",
+    "description": "фонари не горят",
+    "status": "Требуется уточнение",
+    "createdAt": "2026-11-28T17:15:45.427Z",
+    "organizationId": null,
+    "organizationName": null,
+    "territory": null,
+    "incidentId": "2f2ba6cb-5c9c-46d5-9cbd-57cb0355f757",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "Не удалось определить ответственную организацию."
+    }
+  },
+  {
+    "id": "c090dc7b-2c93-4dc9-a685-86a3caed4e08",
+    "secretCode": "8b0bf69a",
+    "category": "Освещение",
+    "location": "Неизвестный район, улица Тестовая, дом 1",
+    "description": "нет фонарей",
+    "status": "Требуется уточнение",
+    "createdAt": "2026-11-28T17:16:50.046Z",
+    "organizationId": null,
+    "organizationName": null,
+    "territory": null,
+    "incidentId": "269b8426-4ae3-4960-9042-0cf9320a0cd4",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": false,
+        "message": "Описание слишком короткое. Добавьте подробности."
+      },
+      "routingMessage": "Не удалось определить ответственную организацию."
+    }
+  },
+  {
+    "id": "4c00cb88-a3b3-4f49-bd72-81b70618233e",
+    "secretCode": "45b574fb",
+    "category": "Освещение",
+    "location": "Центральный район, улица Лесная, дом 15",
+    "description": "нет света",
+    "status": "Требуется уточнение",
+    "createdAt": "2026-11-28T17:41:44.419Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "c8588881-c237-4c45-b577-c9d52f6e442e",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": false,
+        "message": "Описание слишком короткое. Добавьте подробности."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    },
+    "possibleSimilarReport": {
+      "id": "5e3e12cb-7f26-46a3-8257-9b17e1c65592",
+      "description": "Не работает уличный фонарь возле подъезда, вечером двор остаётся без света.",
+      "location": "Центральный район"
+    }
+  },
+  {
+    "id": "d7af0fb0-93cd-4d88-8f7d-29dc7b7154c2",
+    "secretCode": "d7bd10a3",
+    "category": "Освещение",
+    "location": "Центральный район, улица Лесная, дом 15",
+    "description": "нет фонарей",
+    "status": "Требуется уточнение",
+    "createdAt": "2026-11-28T18:08:26.321Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "c8588881-c237-4c45-b577-c9d52f6e442e",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": false,
+        "message": "Описание слишком короткое. Добавьте подробности."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    }
+  },
+  {
+    "id": "45ab2962-3361-4b09-a93e-d85f61eaccd2",
+    "secretCode": "cd5b59b2",
+    "category": "Зимнее содержание",
+    "location": "Центральный район, улица Лесная, дом 15",
+    "description": ".",
+    "status": "Требуется уточнение",
+    "createdAt": "2026-11-28T18:15:44.788Z",
+    "organizationId": "org_winter",
+    "organizationName": "Служба зимнего содержания",
+    "territory": "Центральный район",
+    "incidentId": "656b027a-1df0-4a11-a306-58e340b71ec3",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": false,
+        "message": "Описание слишком короткое. Добавьте подробности."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба зимнего содержания"
+    }
+  },
+  {
+    "id": "22ed117b-04c4-4790-abf5-92e20b134c95",
+    "secretCode": "7587d36a",
+    "category": "Зимнее содержание",
+    "location": "Центральный район, улица Лесная, дом 15",
+    "description": "много снега на парковке",
+    "status": "Новое",
+    "createdAt": "2026-11-28T18:34:24.260Z",
+    "organizationId": "org_winter",
+    "organizationName": "Служба зимнего содержания",
+    "territory": "Центральный район",
+    "incidentId": "066c4de9-8484-44aa-af35-76f773a505b2",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба зимнего содержания"
+    }
+  },
+  {
+    "id": "b3669aab-ae38-419b-b948-14f8d836c4b6",
+    "secretCode": "04fd4442",
+    "category": "Освещение",
+    "location": "Центральный район, улица Тестовая, дом 1",
+    "description": "а",
+    "status": "Требуется уточнение",
+    "createdAt": "2026-11-28T18:36:43.176Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "073ec120-3dfe-4b0a-bedb-e3f366da0a4e",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": false,
+        "message": "Описание слишком короткое. Добавьте подробности."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    }
+  },
+  {
+    "id": "d0186b57-7273-4583-a3b1-e45d27785d85",
+    "secretCode": "ea7e6379",
+    "category": "Освещение",
+    "location": "Центральный район, улица Тестовая, дом 1",
+    "description": "а",
+    "status": "Требуется уточнение",
+    "createdAt": "2026-11-28T18:37:53.046Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "073ec120-3dfe-4b0a-bedb-e3f366da0a4e",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": false,
+        "message": "Описание слишком короткое. Добавьте подробности."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    }
+  },
+  {
+    "id": "67d44a0f-1a51-457a-8bb2-60084f94912c",
+    "secretCode": "8a654b92",
+    "category": "Дороги и тротуары",
+    "location": "Центральный район, улица Садовая, дом 1",
+    "description": "яма на дороге во дворе дома",
+    "status": "Новое",
+    "createdAt": "2026-11-28T18:40:31.372Z",
+    "organizationId": "org_improvement",
+    "organizationName": "Служба городского благоустройства",
+    "territory": "Центральный район",
+    "incidentId": "33c110d8-e3ff-4fdc-9aab-db7bd9d80931",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба городского благоустройства"
+    }
+  },
+  {
+    "id": "298eb050-e76a-46d6-8415-ab9dd6932af1",
+    "secretCode": "2676c52c",
+    "category": "Дороги и тротуары",
+    "location": "Центральный район, улица Садовая, дом 2",
+    "description": "яма на дороге во дворе",
+    "status": "Новое",
+    "createdAt": "2026-11-28T18:41:09.865Z",
+    "organizationId": "org_improvement",
+    "organizationName": "Служба городского благоустройства",
+    "territory": "Центральный район",
+    "incidentId": "66fdd0f7-e7bc-40f2-bfb7-20eaf7d08e59",
+    "officialDelivery": false,
+    "analysis": {
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба городского благоустройства"
+    }
+  },
+  {
+    "id": "108305fb-6f96-4c66-b3f1-05b77e66cab6",
+    "secretCode": "79bf98a3",
+    "category": "Освещение",
+    "location": "Центральный район, улица Лесная, дом 45",
+    "description": "Не работает фонарь возле подъезда",
+    "status": "Новое",
+    "createdAt": "2026-12-01T06:43:40.097Z",
+    "organizationId": "org_lighting_2",
+    "organizationName": "Служба наружного освещения № 2",
+    "territory": "Центральный район",
+    "incidentId": "8a73fa12-d0a9-4f8b-a9ed-03f979b81faa",
+    "officialDelivery": false,
+    "analysis": {
+      "isValid": true,
+      "errors": [],
+      "warnings": [],
+      "questions": [
+        "Укажите номер дома или ближайшего здания.",
+        "Опишите проблему подробнее."
+      ],
+      "categoryMatches": true,
+      "spamDetected": false,
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения № 2"
+    },
+    "possibleSimilarReport": {
+      "id": "c62c952f-8294-4f17-9f90-e559f7c013d5",
+      "description": "Не работает уличный фонарь возле дома, в вечернее время на улице очень темно.",
+      "location": "Центральный район"
+    }
+  },
+  {
+    "id": "397771ee-d158-4959-a932-440ca497754c",
+    "secretCode": "099f544d",
+    "category": "Освещение",
+    "location": "Центральный район, улица Лесная, дом 50",
+    "description": "Не работает фонарь возле подъезда",
+    "status": "Новое",
+    "createdAt": "2026-12-01T06:50:34.218Z",
+    "organizationId": "org_lighting_2",
+    "organizationName": "Служба наружного освещения № 2",
+    "territory": "Центральный район",
+    "incidentId": "7b6fc441-9766-4d32-8c30-d33293ba3db3",
+    "officialDelivery": false,
+    "analysis": {
+      "isValid": true,
+      "errors": [],
+      "warnings": [],
+      "questions": [
+        "Укажите номер дома или ближайшего здания.",
+        "Опишите проблему подробнее."
+      ],
+      "categoryMatches": true,
+      "spamDetected": false,
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения № 2"
+    }
+  },
+  {
+    "id": "b08e7cfa-3c1b-48c7-b23d-521e6da1f6b9",
+    "secretCode": "0c2838d0",
+    "category": "Уборка и санитарное состояние",
+    "location": "Центральный район, улица Лесная, дом 15",
+    "description": "На тротуаре скопился мусор и давно не проводилась уборка",
+    "status": "Новое",
+    "createdAt": "2026-12-01T06:54:49.749Z",
+    "organizationId": "org_cleaning",
+    "organizationName": "Городская служба чистоты",
+    "territory": "Центральный район",
+    "incidentId": "428d2ec8-26e1-4065-a548-dbd58c14602a",
+    "officialDelivery": false,
+    "analysis": {
+      "isValid": true,
+      "errors": [],
+      "warnings": [],
+      "questions": [
+        "Укажите номер дома или ближайшего здания.",
+        "Уточните, где именно находится проблема."
+      ],
+      "categoryMatches": true,
+      "spamDetected": false,
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Городская служба чистоты"
+    }
+  },
+  {
+    "id": "869816e3-0e3f-46e7-9bc9-f96070eec08c",
+    "secretCode": "0b4749bd",
+    "category": "Освещение",
+    "location": "Центральный район, улица Садовая, дом 20",
+    "description": "Не работает фонарь возле дома. https://example.com",
+    "status": "Новое",
+    "createdAt": "2026-12-01T07:04:45.627Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "ec2699c4-8565-4c6a-8f51-26fa770baed4",
+    "officialDelivery": false,
+    "analysis": {
+      "isValid": true,
+      "errors": [],
+      "warnings": [
+        "В описании обнаружена ссылка."
+      ],
+      "questions": [
+        "Укажите номер дома или ближайшего здания."
+      ],
+      "categoryMatches": true,
+      "spamDetected": true,
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    }
+  },
+  {
+    "id": "88e359d1-08df-4f60-802e-0e97deab6ae1",
+    "secretCode": "a9a30971",
+    "category": "Освещение",
+    "location": "Центральный район, улица Садовая, дом 10",
+    "description": "Не работает фонарь возле дома. https://example.com",
+    "status": "Требуется уточнение",
+    "createdAt": "2026-12-01T07:18:30.930Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "416dc9f2-ed58-454d-a24a-e9b37280c89f",
+    "officialDelivery": false,
+    "analysis": {
+      "isValid": true,
+      "errors": [],
+      "warnings": [
+        "В описании обнаружена ссылка."
+      ],
+      "questions": [
+        "Укажите номер дома или ближайшего здания."
+      ],
+      "categoryMatches": true,
+      "spamDetected": true,
+      "spamReasons": [
+        "В описании обнаружена ссылка."
+      ],
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    },
+    "possibleSimilarReport": {
+      "id": "912a3949-9143-45fa-a092-4f771b64c9ef",
+      "description": "Не горит уличный фонарь во дворе, вечером очень темно.",
+      "location": "Центральный район, улица Садовая, дом 10"
+    }
+  },
+  {
+    "id": "c1aa4b27-62bf-4e63-b559-ab987727a330",
+    "secretCode": "6f1a41d2",
+    "category": "Дороги и тротуары",
+    "location": "Центральный район, улица Лесная, дом 16",
+    "description": "ляляляляллялялялялялялялялял",
+    "status": "Новое",
+    "createdAt": "2026-12-01T08:20:44.533Z",
+    "organizationId": "org_improvement",
+    "organizationName": "Служба городского благоустройства",
+    "territory": "Центральный район",
+    "incidentId": "6aa8de7c-2ab5-47b7-a74a-26af8cc8eccf",
+    "officialDelivery": false,
+    "analysis": {
+      "isValid": true,
+      "errors": [],
+      "warnings": [
+        "Возможно, описание не соответствует выбранной категории."
+      ],
+      "questions": [
+        "Укажите номер дома или ближайшего здания.",
+        "Опишите проблему подробнее.",
+        "Уточните, где именно находится проблема."
+      ],
+      "categoryMatches": false,
+      "spamDetected": false,
+      "spamReasons": [],
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба городского благоустройства"
+    }
+  },
+  {
+    "id": "8bf2a188-f597-4408-bf30-a43ed1527686",
+    "secretCode": "e7915288",
+    "category": "Зимнее содержание",
+    "location": "Северный район, улица Лесная, дом 20",
+    "description": "ляляляляляляляляляля",
+    "status": "Требуется уточнение",
+    "createdAt": "2026-12-01T08:24:56.974Z",
+    "organizationId": null,
+    "organizationName": null,
+    "territory": "Северный район",
+    "incidentId": "6f0edd1b-247e-4dc1-8245-eb35e8901304",
+    "officialDelivery": false,
+    "analysis": {
+      "isValid": true,
+      "errors": [],
+      "warnings": [
+        "Обнаружена подозрительная последовательность повторяющихся символов.",
+        "Возможно, описание не соответствует выбранной категории."
+      ],
+      "questions": [
+        "Укажите номер дома или ближайшего здания.",
+        "Опишите проблему подробнее.",
+        "Уточните, где именно находится проблема."
+      ],
+      "categoryMatches": false,
+      "spamDetected": true,
+      "spamReasons": [
+        "Обнаружена подозрительная последовательность повторяющихся символов."
+      ],
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "Не удалось определить ответственную организацию по указанному адресу и категории."
+    }
+  },
+  {
+    "id": "88c9cb0d-767b-49f8-bc89-3f3412697809",
+    "secretCode": "00a9eaab",
+    "category": "Озеленение",
+    "location": "Центральный район, улица Садовая, дом 20",
+    "description": "ляляляляляляляляляля",
+    "status": "Требуется уточнение",
+    "createdAt": "2026-12-01T08:26:02.874Z",
+    "organizationId": "org_improvement",
+    "organizationName": "Служба городского благоустройства",
+    "territory": "Центральный район",
+    "incidentId": "42d3cf38-b68e-474c-a22b-0865c5b24f47",
+    "officialDelivery": false,
+    "analysis": {
+      "isValid": true,
+      "errors": [],
+      "warnings": [
+        "Обнаружена подозрительная последовательность повторяющихся символов.",
+        "Возможно, описание не соответствует выбранной категории."
+      ],
+      "questions": [
+        "Укажите номер дома или ближайшего здания.",
+        "Опишите проблему подробнее.",
+        "Уточните, где именно находится проблема."
+      ],
+      "categoryMatches": false,
+      "spamDetected": true,
+      "spamReasons": [
+        "Обнаружена подозрительная последовательность повторяющихся символов."
+      ],
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба городского благоустройства"
+    }
+  },
+  {
+    "id": "882f5d8b-0087-4d81-9308-bada60d6cadb",
+    "secretCode": "570c662c",
+    "category": "Дороги и тротуары",
+    "location": "Центральный район, улица Лесная, дом 10",
+    "description": "На тротуаре возле дома большая яма",
+    "status": "Новое",
+    "createdAt": "2026-12-01T08:36:09.611Z",
+    "organizationId": "org_improvement",
+    "organizationName": "Служба городского благоустройства",
+    "territory": "Центральный район",
+    "incidentId": "0072996a-d0f3-463c-84b5-9fa4446b57a7",
+    "officialDelivery": false,
+    "analysis": {
+      "isValid": true,
+      "errors": [],
+      "warnings": [],
+      "questions": [
+        "Укажите номер дома или ближайшего здания.",
+        "Опишите проблему подробнее."
+      ],
+      "categoryMatches": true,
+      "spamDetected": false,
+      "spamReasons": [],
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба городского благоустройства"
+    }
+  },
+  {
+    "id": "7d13e8bd-ddff-4ffd-a643-209cb4b097ef",
+    "secretCode": "b4fe81c6",
+    "category": "Дороги и тротуары",
+    "location": "Центральный район, улица Лесная, дом 10",
+    "description": "Повреждено дорожное покрытие, образовалась яма",
+    "status": "Новое",
+    "createdAt": "2026-12-01T08:36:31.859Z",
+    "organizationId": "org_improvement",
+    "organizationName": "Служба городского благоустройства",
+    "territory": "Центральный район",
+    "incidentId": "d20cfded-6643-4f49-bce2-00d7c747852f",
+    "officialDelivery": false,
+    "analysis": {
+      "isValid": true,
+      "errors": [],
+      "warnings": [],
+      "questions": [
+        "Укажите номер дома или ближайшего здания.",
+        "Опишите проблему подробнее.",
+        "Уточните, где именно находится проблема."
+      ],
+      "categoryMatches": true,
+      "spamDetected": false,
+      "spamReasons": [],
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба городского благоустройства"
+    },
+    "possibleSimilarReport": {
+      "id": "882f5d8b-0087-4d81-9308-bada60d6cadb",
+      "description": "На тротуаре возле дома большая яма",
+      "location": "Центральный район, улица Лесная, дом 10"
+    }
+  },
+  {
+    "id": "62bb4fa3-0567-49d6-8363-ebb203549f3f",
+    "secretCode": "d594a0e7",
+    "category": "Освещение",
+    "location": "Центральный район, улица Лесная, дом 15",
+    "description": "Не горит фонарь возле подъезда №1",
+    "status": "Решено",
+    "createdAt": "2026-12-01T08:39:08.823Z",
+    "organizationId": "org_lighting",
+    "organizationName": "Служба наружного освещения",
+    "territory": "Центральный район",
+    "incidentId": "9114bae7-f2c0-4107-b451-473381190ab2",
+    "officialDelivery": false,
+    "analysis": {
+      "isValid": true,
+      "errors": [],
+      "warnings": [],
+      "questions": [
+        "Укажите номер дома или ближайшего здания.",
+        "Опишите проблему подробнее."
+      ],
+      "categoryMatches": true,
+      "spamDetected": false,
+      "spamReasons": [],
+      "descriptionCheck": {
+        "isClear": true,
+        "message": "Описание принято."
+      },
+      "routingMessage": "В демонстрационной системе выбрана организация: Служба наружного освещения"
+    }
+  }
+]

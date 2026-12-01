@@ -1,0 +1,307 @@
+
+[
+  {
+    "district": "Центральный район",
+    "street": "Лесная",
+    "houseFrom": 1,
+    "houseTo": 30,
+    "category": "Уборка и санитарное состояние",
+    "organizationId": "org_cleaning"
+  },
+  {
+    "district": "Центральный район",
+    "street": "Лесная",
+    "houseFrom": 1,
+    "houseTo": 30,
+    "category": "Зимнее содержание",
+    "organizationId": "org_winter"
+  },
+  {
+    "district": "Центральный район",
+    "street": "Лесная",
+    "houseFrom": 1,
+    "houseTo": 30,
+    "category": "Освещение",
+    "organizationId": "org_lighting"
+  },
+  {
+    "district": "Центральный район",
+    "street": "Лесная",
+    "houseFrom": 31,
+    "houseTo": 60,
+    "category": "Освещение",
+    "organizationId": "org_lighting_2"
+  },
+  {
+    "district": "Центральный район",
+    "street": "Лесная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Дороги и тротуары",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Центральный район",
+    "street": "Лесная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Благоустройство",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Центральный район",
+    "street": "Лесная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Озеленение",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Центральный район",
+    "street": "Садовая",
+    "houseFrom": 1,
+    "houseTo": 80,
+    "category": "Уборка и санитарное состояние",
+    "organizationId": "org_cleaning"
+  },
+  {
+    "district": "Центральный район",
+    "street": "Садовая",
+    "houseFrom": 1,
+    "houseTo": 80,
+    "category": "Зимнее содержание",
+    "organizationId": "org_winter"
+  },
+  {
+    "district": "Центральный район",
+    "street": "Садовая",
+    "houseFrom": 1,
+    "houseTo": 40,
+    "category": "Освещение",
+    "organizationId": "org_lighting"
+  },
+  {
+    "district": "Центральный район",
+    "street": "Садовая",
+    "houseFrom": 41,
+    "houseTo": 80,
+    "category": "Освещение",
+    "organizationId": "org_lighting_2"
+  },
+  {
+    "district": "Центральный район",
+    "street": "Садовая",
+    "houseFrom": 1,
+    "houseTo": 80,
+    "category": "Дороги и тротуары",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Центральный район",
+    "street": "Садовая",
+    "houseFrom": 1,
+    "houseTo": 80,
+    "category": "Благоустройство",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Центральный район",
+    "street": "Садовая",
+    "houseFrom": 1,
+    "houseTo": 80,
+    "category": "Озеленение",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Северный район",
+    "street": "Северная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Уборка и санитарное состояние",
+    "organizationId": "org_cleaning"
+  },
+  {
+    "district": "Северный район",
+    "street": "Северная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Зимнее содержание",
+    "organizationId": "org_winter"
+  },
+  {
+    "district": "Северный район",
+    "street": "Северная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Освещение",
+    "organizationId": "org_lighting"
+  },
+  {
+    "district": "Северный район",
+    "street": "Северная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Дороги и тротуары",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Северный район",
+    "street": "Северная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Благоустройство",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Северный район",
+    "street": "Северная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Озеленение",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Северный район",
+    "street": "Полярная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Уборка и санитарное состояние",
+    "organizationId": "org_cleaning"
+  },
+  {
+    "district": "Северный район",
+    "street": "Полярная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Зимнее содержание",
+    "organizationId": "org_winter"
+  },
+  {
+    "district": "Северный район",
+    "street": "Полярная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Освещение",
+    "organizationId": "org_lighting"
+  },
+  {
+    "district": "Северный район",
+    "street": "Полярная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Дороги и тротуары",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Северный район",
+    "street": "Полярная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Благоустройство",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Северный район",
+    "street": "Полярная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Озеленение",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Южный район",
+    "street": "Южная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Уборка и санитарное состояние",
+    "organizationId": "org_cleaning"
+  },
+  {
+    "district": "Южный район",
+    "street": "Южная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Зимнее содержание",
+    "organizationId": "org_winter"
+  },
+  {
+    "district": "Южный район",
+    "street": "Южная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Освещение",
+    "organizationId": "org_lighting"
+  },
+  {
+    "district": "Южный район",
+    "street": "Южная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Дороги и тротуары",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Южный район",
+    "street": "Южная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Благоустройство",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Южный район",
+    "street": "Южная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Озеленение",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Южный район",
+    "street": "Солнечная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Уборка и санитарное состояние",
+    "organizationId": "org_cleaning"
+  },
+  {
+    "district": "Южный район",
+    "street": "Солнечная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Зимнее содержание",
+    "organizationId": "org_winter"
+  },
+  {
+    "district": "Южный район",
+    "street": "Солнечная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Освещение",
+    "organizationId": "org_lighting"
+  },
+  {
+    "district": "Южный район",
+    "street": "Солнечная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Дороги и тротуары",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Южный район",
+    "street": "Солнечная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Благоустройство",
+    "organizationId": "org_improvement"
+  },
+  {
+    "district": "Южный район",
+    "street": "Солнечная",
+    "houseFrom": 1,
+    "houseTo": 60,
+    "category": "Озеленение",
+    "organizationId": "org_improvement"
+  }
+]
